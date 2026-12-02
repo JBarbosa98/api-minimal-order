@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+packages/
+TestResults/
+
+# SQLite
+*.db
+*.db-wal
+*.db-shm
+
+# IDE / SO
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Python (scripts do spec-kit)
+__pycache__/
